@@ -1,0 +1,6 @@
+{
+  "name": "claude-master-bar",
+  "owner": { "name": "iitdaniel" },
+  "description": "master-bar: usage rings, prompt cache timer and a Master prompt button above the Claude Code prompt.",
+  "plugins": [{ "name": "master-bar", "source": "./" }]
+}
