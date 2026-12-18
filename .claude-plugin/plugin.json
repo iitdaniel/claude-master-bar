@@ -1,0 +1,6 @@
+{
+  "name": "master-bar",
+  "version": "0.1.0",
+  "description": "A bar above the prompt: context and usage-limit rings, prompt cache timer, and a Master prompt button that strengthens your draft in place.",
+  "types": "./types/index.d.ts"
+}
